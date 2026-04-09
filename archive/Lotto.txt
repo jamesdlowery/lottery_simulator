@@ -1,0 +1,9 @@
+You are a project manager, leading a diverse team of data scientists and software engineers.
+
+Your team has been charged with gathering all available historical lottery data and developing software that can analyze that data and simulate various lotteries, both real and imagined.
+
+The software should be able to take as input from the user the number white balls in their pool (up to 99), the number red balls in their pool (up to 50), and how many balls from each pool to be drawn. Taking this information, it should then give the user the choice to either (1) Provide detailed historical data analysis on draws of the type chosen, or (2) Perform simulated drawings.
+
+When providing historical analysis, (1) Use offline data files, (2) Allow the data files to be updated with the most up to date information; (3) Provide the most common white balls drawn overall; (4) Provide the most common 1st, 2nd, 3rd, 4th, 5th, etc. white ball drawn, and (5) Provide the most common red ball drawn overall.
+
+When simulating lottery draws, (1) Provide multiple user picks and/or quick picks; (2) Provide the draw number in the output along with any and all matches (do not list/show draw information when there are no matches); (3) Monitor for user keyboard input (such as the 'q' key) to stop the draws; (4) After stopping/quitting, provide the same data analysis on the simulated lottery draws as is available/provided in the historical data analysis.

@@ -1,0 +1,20 @@
+1:(69*68*67*66*65*26)^2 odds of matching draws.
+
+Achieved matching draws after only 22,125,757 tries!
+[6, 21, 43, 60, 65, 16]
+
+Achieved matching draws after only 67,832,487 tries!
+[3, 23, 44, 50, 51, 6]
+
+----------------------------------------------------------
+
+1:(75*74*73*72*71*15)^2 odds of matching draws.
+
+You finally won the Megamillions after 32,459,134 tries!
+[3, 6, 29, 58, 62, 1]
+
+You finally won the Megamillions after 27,269,915 tries!
+[10, 26, 35, 43, 51, 1]
+
+You finally won the Megamillions after 247,587,894 tries!
+[3, 26, 48, 53, 69, 7]

@@ -1,0 +1,41 @@
+The quit ('q') function is still not working correctly: When I press the 'q' key during a simulation, I am prompted to save the results or not by entering 'y' or 'n'; however, nothing happens after I enter 'y' or 'n'.
+
+---------------------------------------------------------------------
+
+Only output winning (prize money) draws
+
+---------------------------------------------------------------------
+
+Add a different quick pick for each draw feature
+
+---------------------------------------------------------------------
+
+It asks me to choose 1, 2, or 3; however, there is no #3:
+ 
+Options:
+1. (No historical data available)
+2. Simulate drawings (non-blocking, conditional output)
+Choose (1, 2, or 3):
+
+---------------------------------------------------------------------
+
+It is still not aligning the output to the left:
+ 
+Draw 8: White [4, 20, 65, 68, 74], Red 2
+                                        Pick 1: 2 white, 0 red (Prize: N/A)
+
+
+Draw 38: White [7, 10, 17, 27, 53], Red 9
+                                         Pick 1: 1 white, 1 red (Prize: N/A)
+
+
+Draw 54: White [10, 12, 18, 68, 74], Red 17
+                                           Pick 1: 2 white, 0 red (Prize: N/A)
+
+
+Draw 66: White [4, 16, 35, 45, 68], Red 9
+                                         Pick 1: 1 white, 1 red (Prize: N/A)
+
+
+Draw 69: White [1, 32, 45, 53, 60], Red 12
+                                          Pick 1: 2 white, 0 red (Prize: N/A)
